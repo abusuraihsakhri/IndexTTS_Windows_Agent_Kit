@@ -1,0 +1,12 @@
+{
+ "voice":"../voices/neutral.wav",
+ "output":"directed_output",
+ "lang":"EN",
+ "max_tokens":80,
+ "pause_ms":220,
+ "segments":[
+  {"text":"What does it mean for a machine to learn?","preset":"curiosity"},
+  {"text":"A machine works with numbers. When we train a model, we adjust its parameters using examples.","preset":"teaching"},
+  {"text":"But what happens when the machine encounters an example it has never seen before?","preset":"discovery"}
+ ]
+}

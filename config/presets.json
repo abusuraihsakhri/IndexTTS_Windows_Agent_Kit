@@ -1,0 +1,8 @@
+{
+ "neutral":{"vector":null,"alpha":1.0,"duration_factor":1.0},
+ "teaching":{"vector":[0.10,0,0,0,0,0,0,0.50],"alpha":0.65,"duration_factor":1.0},
+ "curiosity":{"vector":[0.20,0,0,0,0,0,0.25,0.15],"alpha":0.65,"duration_factor":1.0},
+ "discovery":{"vector":[0.20,0,0,0,0,0,0.30,0.20],"alpha":0.65,"duration_factor":1.0},
+ "serious":{"vector":[0,0,0.05,0,0,0.05,0,0.55],"alpha":0.6,"duration_factor":1.0},
+ "storytelling":{"vector":[0.25,0,0,0,0,0,0.20,0.20],"alpha":0.65,"duration_factor":1.0}
+}

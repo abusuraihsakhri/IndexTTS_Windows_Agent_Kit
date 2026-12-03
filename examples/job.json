@@ -1,0 +1,10 @@
+{
+ "voice":"../voices/neutral.wav",
+ "script":"script.txt",
+ "output":"output",
+ "preset":"teaching",
+ "lang":"EN",
+ "max_tokens":80,
+ "pause_ms":220,
+ "max_chars":300
+}

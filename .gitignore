@@ -1,0 +1,24 @@
+# Model weights & large binaries
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.onnx
+
+# Cloned upstream & local production outputs
+index-tts/
+production/
+voices/
+jobs/
+reports/
+*.wav
+*.mp3
+*.log
+
+# Python / uv environments
+.venv/
+__pycache__/
+*.pyc
+.uv-cache/

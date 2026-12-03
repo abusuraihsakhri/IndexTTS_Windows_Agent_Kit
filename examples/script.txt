@@ -1,0 +1,5 @@
+What does it mean for a machine to learn?
+
+A machine works with numbers. When we train a model, we adjust its parameters using examples.
+
+But what happens when the machine encounters an example it has never seen before?
